@@ -9,6 +9,9 @@ public class FindThirdLargestNumber{
         System.out.println("third largest unique number becomes :"+uniqueNumber);
     }
 }
-// distinct()->1,4,6,8,9,12
-// after reverse: 12,9,8,6,4,1
-// skip(2)->8 is third largest number .
+/*
+distinct()->1,4,6,8,9,12
+after reverse: 12,9,8,6,4,1
+skip(2)->8 is third largest number.
+
+*/ 
