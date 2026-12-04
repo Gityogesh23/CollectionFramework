@@ -27,7 +27,7 @@ public class PredicateDemo {
                                     .collect(Collectors.toList());
     System.out.println("Even Numbers Are: "+evenNumbers);//[2,4,6]
 
-    //Predicate to check if a string is nin-empty
+    //Predicate to check if a string is non-empty
     Predicate<String>isNonEmpty=str->!str.isEmpty();
 
     System.out.println("Is 'Hello' non-empty? " + isNonEmpty.test("Hello")); // true
